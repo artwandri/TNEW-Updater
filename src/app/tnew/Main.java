@@ -18,11 +18,11 @@ public class Main extends Activity {
     static final String RESULT = "app.tnew.RESULT";
     static final int GREEN = Color.rgb(34, 160, 70), GRAY = Color.rgb(110, 110, 110), BLUE = Color.rgb(40, 90, 200);
 
-    static Main screen;          // current activity, for background thread updates
+    static Main screen;
     static boolean busy;
-    static String status;        // shown on the main button while working
+    static String status;
     static long lastCheck;
-    static boolean newest;       // last check says the installed game is current
+    static boolean newest;
     static final int INSTALL = 0, UPDATE = 1, CHECK = 2;
     TextView note;
 
