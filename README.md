@@ -7,8 +7,9 @@ Not made by or affiliated with the game's developer. It does not include or re-h
 
 ## Buttons
 - **Install / Uninstall** installs the game, or removes it if it is already installed.
-- **Auto-Update** is green when on, gray when off. When on, a newer release is installed over the current one.
+- **Update** Updates game if you have old version.
 
 ## Status
-Builds and passes signature checks. Not yet tested on a headset.
+Working fine.
+
 
