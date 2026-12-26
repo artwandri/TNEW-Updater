@@ -2,7 +2,6 @@ package app.tnew;
 
 import java.util.regex.*;
 
-/** Pure parsing/version logic, testable on a desktop JVM. */
 public final class Itch {
     public static final class Upload { public String id, name, version; }
 
